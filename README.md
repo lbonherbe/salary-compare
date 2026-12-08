@@ -1,5 +1,7 @@
 # Salary Tax Comparator
 
+> **Superseded by [salary-compare-v2](https://github.com/lbonherbe/salary-compare-v2)** ([live demo](https://salary-compare-v2.streamlit.app/)). Version 2 adds Geneva residents and cross-border workers living in France, shows the total cost to the employer on every card, and is the one that gets updated. This repository stays as it is, for reference.
+
 Interactive web app comparing **gross-to-net salary** across **Austria, Hungary, Poland & France**, including full employer cost and age-aware family benefits.
 
 Built with Streamlit + Plotly. Tax rules modeled on 2025 legislation.
